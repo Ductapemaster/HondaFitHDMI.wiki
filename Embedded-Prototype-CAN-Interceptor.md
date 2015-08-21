@@ -10,4 +10,11 @@ The prototype is being built on a combination protoboard and breadboard.  The MC
 ##Power
 For the prototype, USB will supply 5V power to the Teensy and the CAN peripherals.  The Teensy has a built-in 3.3V regulator for the processor, and all of the CAN peripherals require a 5V supply.  A ground wire will be connected to the chassis of the car as a reference point.
 
+##Datasheets
+[Microchip MCP2515 CAN Controller](http://ww1.microchip.com/downloads/en/DeviceDoc/21801G.pdf)
 
+[NXP TJA1050 CAN Transceiver](http://www.nxp.com/documents/data_sheet/TJA1050.pdf)
+
+[NXP TJA1040 CAN Transceiver](http://www.nxp.com/documents/data_sheet/TJA1040.pdf)
+
+[Freescale MK20 Processor Series](https://www.pjrc.com/teensy/K20P64M72SF1.pdf)
