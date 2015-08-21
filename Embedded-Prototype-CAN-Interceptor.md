@@ -10,6 +10,13 @@ The prototype is being built on a combination protoboard and breadboard.  The MC
 ##Power
 For the prototype, USB will supply 5V power to the Teensy and the CAN peripherals.  The Teensy has a built-in 3.3V regulator for the processor, and all of the CAN peripherals require a 5V supply.  A ground wire will be connected to the chassis of the car as a reference point.
 
+##Connectors
+The BCAN connector is a MX34-series connector from JAE.  These can be found online cheaply.
+
+* Female PCB Socket (On head unit): JAE [MX34020NF1](https://estore.heilind.com/MX34020NF1/JAEMX34020NF1.html)
+* Male Plug (From car): JAE [MX34020SF1](http://www.mouser.com/ProductDetail/JAE-Electronics/MX34020SF1/?qs=sGAEpiMZZMs7eK6h2EBtKnWTrtNQq8%252bVtTwgaPJDb5g%3d)
+* Crimp Pins: [M34S75C4F1](http://www.mouser.com/Search/ProductDetail.aspx?R=M34S75C4F1virtualkey65610000virtualkey656-M34S75C4F1)
+
 ##Datasheets
 [Microchip MCP2515 CAN Controller](http://ww1.microchip.com/downloads/en/DeviceDoc/21801G.pdf)
 
