@@ -1,3 +1,6 @@
+# Demo
+A demonstration of the prototype hardware can be found here: https://youtu.be/ffWo1LNsV7A
+
 # Project Goals
 The main goal of this project is to modify the entertainment system in the 2015 Honda Fit in order to enable HDMI input while driving.  The purpose of this is so a user can use their phone or other HDMI device to display maps or other navigational aids on the display.  Currently, the HDMI input is only enabled while the car is in 'Park', or when the car ignition is off.  There are flags in the diagnostic menu of the head unit that indicate these states, among others.
 
