@@ -19,7 +19,7 @@ See the Proof of Concept page below for further test details.
 * [[Proof of Concept|Proof-of-Concept]]
 * [[Prototype Hardware|Embedded-Prototype-CAN-Interceptor]]
 
-## Possible Attack Vectors (make pages for each?)
+## Possible Attack Vectors
 * [[Head unit internals|Head-Unit-Disassembly]]
 * Wireless (WiFi/Bluetooth)
 * HondaLink Application/Mirrorlink Protocol
