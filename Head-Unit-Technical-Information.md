@@ -8,7 +8,18 @@
 
 ##Required Data Output
 * Setting clock in gauge cluster
-* Identification?
+* Identification?  Not sending back frames from the head unit to the car does not seem to cause problems with operation.
+
+##HDMI Lockout
+The HDMI lockout feature is triggered by a logical OR of two inputs:
+
+1. The car being in a gear that is not park
+2. The car travelling at any speed >0
+
+In order to disable this feature, two CAN frames must be modified to set these values properly.  Speed from the GPS does not affect the feature lockout.
+
+##Feature Lockout
+Other features are locked out by the head unit when the car is travelling at speed.  In order to enable HDMI, the speed value must be set to zero, so by default, all the locked out features are also enabled.
 
 #Diagnostic Menu
 The diagnostic menu on the head unit can be access in the following steps:
