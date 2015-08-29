@@ -1,4 +1,4 @@
-#Testing with Raspberry Pi Proof of Concept Hardware
+#Testing with Proof of Concept Hardware
 ##Test One
 In order to test how much data the head unit requires to enable the HDMI input, the following test was carried out:
 - Disconnect the BCAN network from the head unit
@@ -35,7 +35,7 @@ To get around this, the vehicle speed frame was also modified so that the speed 
 
 This test's firmware is available here: [hdmi_enable](https://github.com/Ductapemaster/HondaFitHDMI/blob/master/teensy/hdmi_enable/)
 
-Some modifications are planned for the libraries used to implement this firmware, but other than that, this code achieves the project's main goal!
+Some modifications are planned for the libraries used to implement this firmware, but other than that, **this code achieves the project's main goal!**
 
 ##Further testing
 More data on the BCAN bus needs to be decoded.  There are features that exist on the bus that either have been observed and undocumented/unanalyzed, or totally unobserved.  This testing is ongoing.
