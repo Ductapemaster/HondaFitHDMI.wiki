@@ -29,14 +29,36 @@ The diagnostic menu on the head unit can be access in the following steps:
 3. Diagnostic menu will appear in a couple of seconds
 
 ##B-CAN Flags
-List of B-CAN Flags and what they mean
+| Flag Name    | Origin                | Meaning                 | Related CAN ID                 |
+|--------------|-----------------------|-------------------------|--------------------------------|
+| VSPNE        | ???                   | Vehicle Speed (PNE?)    | 12F85050                       |
+| AT           | Gauge Control?        | Automatic Transmission? | 12F85150                       |
+| ILLUMI       | Gauge Control         | Dash illumination value | 12F85450                       |
+| VINNO        | MICU                  | VIN Number              | 16F86250                       |
+| ACINFO       | AC Unit (if equipped) | AC Unit information     | ??? (I don't have an AC unit!) |
+| STRG_ANG     | Gauge Control/FCAN    | Steering wheel angle    | 12F97150                       |
+| ODO_TRIP     | Gauge Control         | Trip A counter (more??) | 12F95F50                       |
+| TRICOM1      | Gauge Control         | ???                     | ???                            |
+| TRICOM2      | Gauge Control         | ???                     | ???                            |
+| TRICOM3      | Gauge Control         | ???                     | ???                            |
+| TRICOM4      | Gauge Control         | ???                     | ???                            |
+| HLSW_ICU/ICD | ???                   | ???                     | ???                            |
+| MICU_ICU/ICD | MICU???               | ???                     | ???                            |
 
 ##F-CAN Flags
 List of F-CAN Flags and what they mean
 
 ##Vehicle Status Flags
-|Flag Name   |Value Range   |Meaning               |Data Source                            |
-|:-----------|:-------------|:---------------------|:--------------------------------------|
-|IG          |[0,1]         |Ignition              |Related to VIN?  F-CAN?                |
-|PARK        |[0,1]         |Parking Brake         |B-CAN, ID 0x12F85150 and/or Physical Switch|
-|PARK-VIDEO  |[0,1]         |HDMI Video Enable     |B-CAN, ID 0x12F85150                       |
+| Flag Name              | Flag Type | Meaning                            | Data Source                 |
+|------------------------|:---------:|------------------------------------|-----------------------------|
+| BACK                   |  Boolean  | Reverse gear active                | BCAN or physical switch     |
+| IG                     |  Boolean  | Ignition active                    | Possibly FCAN?              |
+| ILL                    |  Boolean  | Dash illumination active           | BCAN                        |
+| ILL CANCEL             |  Boolean  | Dash illumination off              | BCAN                        |
+| ILL STEP               |  Integer  | Brightness setting.  0-22.         | BCAN, knob on gauge cluster |
+| Speed                  |  Integer  | Vehicle Speed in km/h              | BCAN                        |
+| PARK-VIDEO             |  Boolean  | Vehicle in park gear               | BCAN                        |
+| PARK                   |  Boolean  | Parking brake active               | Physical switch             |
+| Current Received VIN   |  Integer  | VIN received from BCAN bus         | BCAN                        |
+| Initial registered VIN |  Integer  | First VIN unit was registered with | Stored in unit              |
+| Last Registered VIN    |  Integer  | ID of last registered VIN          | Stored in unit              |
