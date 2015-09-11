@@ -45,9 +45,6 @@ The diagnostic menu on the head unit can be access in the following steps:
 | HLSW_ICU/ICD | ???                   | ???                     | ???                            |
 | MICU_ICU/ICD | MICU???               | ???                     | ???                            |
 
-##F-CAN Flags
-List of F-CAN Flags and what they mean
-
 ##Vehicle Status Flags
 | Flag Name              | Flag Type | Meaning                            | Data Source                 |
 |------------------------|:---------:|------------------------------------|-----------------------------|
