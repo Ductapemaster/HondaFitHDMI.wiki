@@ -17,6 +17,9 @@ The BCAN connector is a MX34-series connector from JAE.  These can be found onli
 * Male Plug (From car): JAE [MX34020SF1](http://www.mouser.com/ProductDetail/JAE-Electronics/MX34020SF1/?qs=sGAEpiMZZMs7eK6h2EBtKnWTrtNQq8%252bVtTwgaPJDb5g%3d)
 * Crimp Pins: [M34S75C4F1](http://www.mouser.com/Search/ProductDetail.aspx?R=M34S75C4F1virtualkey65610000virtualkey656-M34S75C4F1)
 
+##Hardware
+As of October 27th, 6 prototype boards have been ordered for first round hardware.  The layout and BOM can be found [here](https://github.com/Ductapemaster/HondaFitHDMI/tree/master/pcb/v1.0).
+
 ##Datasheets
 [Microchip MCP2515 CAN Controller](http://ww1.microchip.com/downloads/en/DeviceDoc/21801G.pdf)
 
